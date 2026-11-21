@@ -39,3 +39,7 @@ Our project follows a standard MVC design pattern:
 ---
 
 *Developed with ❤️ by the project team.*
+
+## License
+
+Source code is released under the [MIT License](LICENSE). Audio files in music/ (including 卧龙吟.wav) are third-party works owned by their respective rights holders and are not covered by this license.
