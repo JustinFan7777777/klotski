@@ -26,7 +26,8 @@ Our project follows a standard MVC design pattern:
 ## 🚀 How to Run
 1.  **Clone the repository**:
     ```bash
-    git clone [https://github.com/FanXiaole/project_klotski.git](https://github.com/FanXiaole/project_klotski.git)
+    git clone https://github.com/JustinFan7777777/klotski.git
+    cd klotski
     ```
 2.  **Open in IDE**: Import the project into IntelliJ IDEA or Eclipse.
 3.  **Run**: Locate the main entry point (usually `Main.java` or `GameFrame.java`) and run the application.
